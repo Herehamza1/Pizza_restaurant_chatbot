@@ -1,0 +1,91 @@
+{
+    "restaurant": "The Ember Oven",
+    "currency": "PKR",
+    "categories": [
+        {
+            "name": "Pizzas",
+            "items": [
+                {
+                    "id": "p001",
+                    "name": "Margherita",
+                    "size": [
+                        "small",
+                        "medium",
+                        "large"
+                    ],
+                    "price": {
+                        "small": 700,
+                        "medium": 1100,
+                        "large": 1500
+                    },
+                    "desc": "Tomato, mozzarella, basil",
+                    "ingredients": [
+                        "tomato",
+                        "cheese",
+                        "basil"
+                    ],
+                    "popular": true
+                },
+                {
+                    "id": "p002",
+                    "name": "Pepperoni Feast",
+                    "size": [
+                        "small",
+                        "medium",
+                        "large"
+                    ],
+                    "price": {
+                        "small": 900,
+                        "medium": 1400,
+                        "large": 1900
+                    },
+                    "desc": "Extra pepperoni, mozzarella",
+                    "ingredients": [
+                        "pepperoni",
+                        "cheese"
+                    ],
+                    "spicy": false
+                }
+            ]
+        },
+        {
+            "name": "Drinks",
+            "items": [
+                {
+                    "id": "d001",
+                    "name": "Coke Can",
+                    "price": 200,
+                    "desc": "330ml Coca-Cola",
+                    "popular": true
+                },
+                {
+                    "id": "d002",
+                    "name": "Mint Margarita",
+                    "price": 350,
+                    "desc": "Non-alcoholic mint cooler"
+                }
+            ]
+        },
+        {
+            "name": "Sides",
+            "items": [
+                {
+                    "id": "s001",
+                    "name": "Garlic Bread",
+                    "price": 300,
+                    "desc": "4 pcs, garlic butter"
+                },
+                {
+                    "id": "s002",
+                    "name": "Chicken Wings (6pcs)",
+                    "price": 650,
+                    "desc": "Spicy or BBQ"
+                }
+            ]
+        }
+    ],
+    "policies": {
+        "delivery_time": "30-45 minutes",
+        "cancellation": "Cancel within 5 minutes for full refund."
+    }
+}
